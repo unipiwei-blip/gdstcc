@@ -1,0 +1,15 @@
+# GDSTCC robots.txt
+User-agent: *
+Allow: /assets/
+Allow: /
+
+User-agent: Baiduspider
+Allow: /assets/
+Allow: /
+
+User-agent: Googlebot
+Allow: /assets/
+Allow: /
+
+Host: www.gdstcc.com
+Sitemap: https://www.gdstcc.com/sitemap.xml

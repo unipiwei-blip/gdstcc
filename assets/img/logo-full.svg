@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 76" role="img" aria-label="广东思拓双创服务中心 GDSTCC">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f46e5"/>
+      <stop offset="0.55" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="a" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#fbbf24"/>
+      <stop offset="1" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="74" height="74" rx="20" fill="url(#g)"/>
+  <path d="M20 38h11v-9h13v9h11v9H20z" fill="#fff" opacity="0.95"/>
+  <path d="M33 29 38 13l5 16z" fill="url(#a)"/>
+  <circle cx="26" cy="53" r="6.2" fill="none" stroke="#fff" stroke-width="3.5" opacity="0.9"/>
+  <circle cx="52" cy="53" r="6.2" fill="none" stroke="#fff" stroke-width="3.5" opacity="0.9"/>
+  <circle cx="39" cy="53" r="3.4" fill="url(#a)"/>
+  <text x="92" y="35" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="800" letter-spacing="2" fill="#1e293b">GDSTCC</text>
+  <text x="93" y="57" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="14" letter-spacing="3" fill="#64748b">广东思拓双创服务中心</text>
+</svg>
