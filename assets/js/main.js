@@ -42,23 +42,19 @@
     });
   }
 
-  // 阅读量：基础值 ≥1200（按内容 key 稳定生成），每次页面加载 +5~12，存于本地浏览器
+  // 阅读量：每位访客首次打开在 1200~1600 之间随机取基础值，之后每次刷新 +5~12，存于本地浏览器
   var counters = document.querySelectorAll('.read-count');
   if (counters.length) {
-    // 简单稳定哈希 → 1200~4999 的起始基数
-    function baseOf(key) {
-      var h = 0;
-      for (var i = 0; i < key.length; i++) { h = (h * 31 + key.charCodeAt(i)) >>> 0; }
-      return 1200 + (h % 3800);
-    }
     counters.forEach(function (el) {
       var key = el.getAttribute('data-key') || location.pathname;
       var k = 'gdstcc_read_' + key;
-      var base = baseOf(key);
       var cur = 0;
       try { cur = parseInt(localStorage.getItem(k), 10) || 0; } catch (e) { cur = 0; }
-      if (cur < base) cur = base;                 // 至少 1200
-      cur += 5 + Math.floor(Math.random() * 8);   // 每次刷新 +5~12
+      if (cur === 0) {
+        cur = 1200 + Math.floor(Math.random() * 401); // 首次基础值 1200~1600（每人不同）
+      } else {
+        cur += 5 + Math.floor(Math.random() * 8);     // 每次刷新 +5~12
+      }
       try { localStorage.setItem(k, String(cur)); } catch (e) {}
       el.textContent = cur.toLocaleString('zh-CN') + ' 阅读';
     });
