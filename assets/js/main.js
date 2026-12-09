@@ -27,4 +27,18 @@
       a.parentElement.classList.add('active');
     }
   });
+
+  // 网址导航 tab 切换（科创生态资源页）
+  var tabs = document.querySelectorAll('.nav-tab');
+  if (tabs.length) {
+    tabs.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        tabs.forEach(function (t) { t.classList.remove('on'); });
+        document.querySelectorAll('.nav-panel').forEach(function (p) { p.classList.remove('on'); });
+        btn.classList.add('on');
+        var panel = document.getElementById('panel-' + btn.getAttribute('data-tab'));
+        if (panel) panel.classList.add('on');
+      });
+    });
+  }
 })();
