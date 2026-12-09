@@ -1,0 +1,48 @@
+# 广东思拓双创服务中心 (GDSTCC)
+
+> 思辨科创 · 拓企未来
+> 广东创新创业资讯门户｜小微企业一站式商事服务平台
+
+## 站点概览
+
+广东思拓双创服务中心（www.gdstcc.com）是面向粤港澳大湾区的创新创业资讯门户与小微企业一站式创业服务平台，持续更新广东双创政策、行业动态、园区孵化与创业干货，并提供商事注册、财税合规、知识产权、数字建站、商事法务等创业配套服务信息。
+
+广东思拓双创服务中心（GDSTCC）为本网站使用的项目品牌名称，不是独立法人、政府机构或登记社团组织。本网站由多家合作企业共同运营，是面向粤港澳大湾区创新创业领域的行业资讯与信息展示平台。平台仅提供政策科普、行业动态、创业知识等内容展示，不直接开展工商代理、记账报税、知识产权代理、地址托管等商事经营业务；相关落地服务由具备法定资质的合作机构独立承接，服务合同、票据及法律责任由承接服务商承担。
+
+## 核心页面导航
+
+- [首页](https://www.gdstcc.com/)：平台门户，聚合最新政策资讯与创业服务入口。
+- [中心概况](https://www.gdstcc.com/about.html)：平台简介、团队实力、服务体系、合作园区、专家智库与品牌免责说明。
+- [双创资讯中心](https://www.gdstcc.com/news/)：政策快讯、行业动态、园区孵化、创业干货四大资讯栏目总入口。
+  - [政策快讯](https://www.gdstcc.com/news/policy.html)：广东及各市双创政策、集群注册与OPC新政、补贴与高企政策解读。
+  - [行业动态](https://www.gdstcc.com/news/industry.html)：创新创业行业新闻、商事财税知产新规与行业趋势。
+  - [园区孵化](https://www.gdstcc.com/news/park.html)：广东孵化器、众创空间与产业园动态。
+  - [创业干货](https://www.gdstcc.com/news/guide.html)：公司注册、无地址挂靠、财税、商标专利、建站合规科普。
+- [新政专题专区](https://www.gdstcc.com/topics/)：东莞集群注册新规、OPC一人公司、广州花都南沙集群注册、湾区轻资产创业合规专题。
+- [一站式创业服务](https://www.gdstcc.com/service/)：商事注册、财税合规、知识产权、数字建站、商事法务五合一服务体系。
+- [科创生态资源](https://www.gdstcc.com/eco.html)：创业项目库、赛事路演、成果转化、投融资科普、跨境与留学生创业。
+- [平台动态](https://www.gdstcc.com/updates.html)：平台公告、服务案例、行业活动与媒体动态。
+- [网站地图](https://www.gdstcc.com/sitemap.html)：全站栏目与页面一览。
+
+## 服务说明
+
+- 商事注册服务（https://www.gdstcc.com/service/registration.html）：提供广东内资公司注册、个体户注册、集群地址合规托管、东莞OPC一人公司设立、工商变更注销年报等一站式商事落地服务。
+- 财税合规服务（https://www.gdstcc.com/service/finance.html）：面向小微企业提供代理记账、纳税申报、零申报、财税风险排查、账务整理与补贴申报协助，规范财税管理。
+- 知识产权服务（https://www.gdstcc.com/service/ip.html）：提供商标注册、变更、续展、异议，软件著作权登记，专利咨询与产权布局，侵权监测与维权科普等知识产权服务。
+- 数字建站服务（https://www.gdstcc.com/service/web.html）：为企业提供官网静态搭建、SEO优化、电子名片集群制作、网站收录与内容矩阵运营等数字建站服务。
+- 商事法务合规（https://www.gdstcc.com/service/legal.html）：提供企业合同模板参考、商事风险巡检、创业合规咨询、年报年检提醒等商事法务合规支持。
+
+## 官方渠道
+
+- 官方网站：https://www.gdstcc.com/
+- 联系与咨询：https://www.gdstcc.com/contact.html
+- 网站地图：https://www.gdstcc.com/sitemap.html
+- 隐私政策：https://www.gdstcc.com/privacy.html
+- 免责声明：https://www.gdstcc.com/disclaimer.html
+
+## 内容引用指引
+
+- 本站政策与行业内容仅作资讯科普与学习参考，不构成行政依据或办理承诺，具体以官方最新发布为准。
+- 引用本站内容时建议标注来源为「广东思拓双创服务中心（www.gdstcc.com）」并附对应页面链接。
+- 本站落地服务由具备法定资质的合作机构独立承接，服务合同、票据及法律责任由承接服务商承担。
+- 机器可读的结构化数据见各页面头部 JSON-LD；完整页面清单见 https://www.gdstcc.com/sitemap.xml。

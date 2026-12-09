@@ -1,5 +1,35 @@
-# GDSTCC robots.txt
+# GDSTCC robots.txt — 搜索引擎与生成式AI爬虫友好
+# 站点：广东思拓双创服务中心 www.gdstcc.com
+
 User-agent: *
+Allow: /assets/
+Allow: /
+
+User-agent: GPTBot
+Allow: /assets/
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /assets/
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /assets/
+Allow: /
+
+User-agent: Bytespider
+Allow: /assets/
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /assets/
+Allow: /
+
+User-agent: Google-Extended
+Allow: /assets/
+Allow: /
+
+User-agent: PerplexityBot
 Allow: /assets/
 Allow: /
 
@@ -8,6 +38,10 @@ Allow: /assets/
 Allow: /
 
 User-agent: Googlebot
+Allow: /assets/
+Allow: /
+
+User-agent: bingbot
 Allow: /assets/
 Allow: /
 

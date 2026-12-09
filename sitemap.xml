@@ -1,309 +1,411 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://www.gdstcc.com/index.html</loc>
+    <loc>https://www.gdstcc.com/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/about.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/about.html"/>
   </url>
   <url>
-    <loc>https://www.gdstcc.com/news/index.html</loc>
+    <loc>https://www.gdstcc.com/news/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/policy.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/policy.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/industry.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/industry.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/industry.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/park.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/park.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/park.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/guide.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/guide.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/dg-cluster-1211-rules.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/dg-cluster-1211-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/dg-cluster-1211-rules.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/dongguan-opc-one-person-company.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/dongguan-opc-one-person-company.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/dongguan-opc-one-person-company.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/gz-huadu-cluster-hosting.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/gz-huadu-cluster-hosting.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/gz-huadu-cluster-hosting.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/gz-nansha-startup-subsidy.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/gz-nansha-startup-subsidy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/gz-nansha-startup-subsidy.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/gd-high-tech-enterprise-policy.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/gd-high-tech-enterprise-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/gd-high-tech-enterprise-policy.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/gd-small-micro-tax-policy.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/gd-small-micro-tax-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/gd-small-micro-tax-policy.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/gd-business-registration-reform.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/gd-business-registration-reform.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/gd-business-registration-reform.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/guangdong-startup-ecosystem-trend.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/guangdong-startup-ecosystem-trend.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/guangdong-startup-ecosystem-trend.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/cross-border-e-commerce-compliance.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/cross-border-e-commerce-compliance.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/cross-border-e-commerce-compliance.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/ip-rights-startup-value.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/ip-rights-startup-value.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/ip-rights-startup-value.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/incubator-value-shift.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/incubator-value-shift.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/incubator-value-shift.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/ai-startup-compliance.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/ai-startup-compliance.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/ai-startup-compliance.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/brand-site-value.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/brand-site-value.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/brand-site-value.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/dongguan-incubator-cluster-update.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/dongguan-incubator-cluster-update.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/dongguan-incubator-cluster-update.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/greater-bay-incubator-network.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/greater-bay-incubator-network.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/greater-bay-incubator-network.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/guangzhou-park-lease-guide.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/guangzhou-park-lease-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/guangzhou-park-lease-guide.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/shenzhen-foshan-park-trend.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/shenzhen-foshan-park-trend.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/shenzhen-foshan-park-trend.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/incubator-application-tips.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/incubator-application-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/incubator-application-tips.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/park-enterprise-service-upgrade.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/park-enterprise-service-upgrade.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/park-enterprise-service-upgrade.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/company-registration-pitfalls.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/company-registration-pitfalls.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/company-registration-pitfalls.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/no-address-hosting-guide.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/no-address-hosting-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/no-address-hosting-guide.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/small-business-bookkeeping-basics.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/small-business-bookkeeping-basics.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/small-business-bookkeeping-basics.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/trademark-registration-guide.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/trademark-registration-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/trademark-registration-guide.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/software-copyright-guide.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/software-copyright-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/software-copyright-guide.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/annual-report-compliance.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/annual-report-compliance.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/annual-report-compliance.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/news/startup-contract-basics.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/news/startup-contract-basics.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/news/startup-contract-basics.html"/>
   </url>
   <url>
-    <loc>https://www.gdstcc.com/topics/index.html</loc>
+    <loc>https://www.gdstcc.com/topics/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/topics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/topics/"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/topics/dg-cluster-1211.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/topics/dg-cluster-1211.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/topics/dg-cluster-1211.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/topics/dg-opc.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/topics/dg-opc.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/topics/dg-opc.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/topics/gz-cluster.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/topics/gz-cluster.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/topics/gz-cluster.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/topics/bay-light-asset.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/topics/bay-light-asset.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/topics/bay-light-asset.html"/>
   </url>
   <url>
-    <loc>https://www.gdstcc.com/service/index.html</loc>
+    <loc>https://www.gdstcc.com/service/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/service/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/service/"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/service/registration.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/service/registration.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/service/registration.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/service/finance.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/service/finance.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/service/finance.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/service/ip.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/service/ip.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/service/ip.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/service/web.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/service/web.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/service/web.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/service/legal.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/service/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/service/legal.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/eco.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.65</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/eco.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/eco.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/updates.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/updates.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/updates.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/contact.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/contact.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/sitemap.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/sitemap.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/sitemap.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/privacy.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/privacy.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/disclaimer.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/disclaimer.html"/>
   </url>
   <url>
     <loc>https://www.gdstcc.com/links.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.gdstcc.com/links.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gdstcc.com/links.html"/>
   </url>
 </urlset>
